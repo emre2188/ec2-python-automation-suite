@@ -1,0 +1,19 @@
+{
+  "ImageId": "ami-0230bd60aa48260c6",
+  "InstanceType": "t2.micro",
+  "KeyName": "emre-python-proj",
+  "SecurityGroupIds": ["sg-020d872e9fc4468b0"],
+  "SubnetId": "subnet-064a4688d6034d45f",
+  "TagSpecifications": [
+    {
+      "ResourceType": "instance",
+      "Tags": [
+        {"Key": "Name", "Value": "DevInstance"},
+        {"Key": "Environment", "Value": "dev"},
+        {"Key": "Owner", "Value": "emre"}
+      ]
+    }
+  ],
+  "MinCount": 2,
+  "MaxCount": 4
+}
